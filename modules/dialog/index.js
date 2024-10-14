@@ -117,10 +117,9 @@ module.exports = {
 	close: function () {
 		if ( mapDialog && mapDialog.map.useRouter ) {
 			router.navigate( '' );
-			// #navigate uses history.pushState which doesn't trigger a
-			// hashchange event, so we still need to close the dialog manually.
+		} else {
+			close();
 		}
-		close();
 	},
 
 	private: {
