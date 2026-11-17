@@ -3,6 +3,7 @@
 namespace Kartographer\Tests;
 
 use Kartographer\CoordFormatter;
+use MediaWiki\MainConfigNames;
 use MediaWikiIntegrationTestCase;
 use Wikimedia\Parsoid\Core\DomPageBundle;
 use Wikimedia\Parsoid\Ext\ParsoidExtensionAPI;
@@ -37,6 +38,16 @@ class CoordFormatterTest extends MediaWikiIntegrationTestCase {
 			[ '27°46′23″N 82°38′24″W', 27.773056, -82.64 ],
 			[ '29°57′31″N 90°3′54″W', 29.958611, -90.065 ],
 		];
+	}
+
+	public function testLegacyMaplinkEscape(): void {
+		$msgDirs = [];
+		$msgDirs[] = __DIR__ . '/data/i18n';
+		$this->overrideConfigValue( MainConfigNames::MessagesDirs, $msgDirs );
+
+		$formatter = new CoordFormatter( 10, 10 );
+		$res = $formatter->format( 'en', );
+		$this->assertEquals( '&lt;b&gt;XSS-MARKER&lt;/b&gt; 10', $res, 'Coordinate message HTML should be escaped' );
 	}
 
 	/**
