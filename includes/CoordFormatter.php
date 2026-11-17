@@ -3,6 +3,7 @@
 namespace Kartographer;
 
 use MediaWiki\Language\Language;
+use MediaWiki\Parser\Sanitizer;
 use Wikimedia\Message\ParamType;
 use Wikimedia\Message\ScalarParam;
 use Wikimedia\Parsoid\DOM\DocumentFragment;
@@ -56,10 +57,11 @@ class CoordFormatter {
 	 * @return string
 	 */
 	public function format( $language ): string {
-		return wfMessage( $this->msgKey )
+		$message = wfMessage( $this->msgKey )
 			->numParams( ...$this->lat, ...$this->lon )
 			->inLanguage( $language )
 			->plain();
+		return Sanitizer::escapeCombiningChar( htmlspecialchars( $message, ENT_QUOTES, 'UTF-8', false ) );
 	}
 
 	/**
