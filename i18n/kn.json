@@ -2,6 +2,7 @@
 	"@metadata": {
 		"authors": [
 			"Omshivaprakash",
+			"Srf123",
 			"Yogesh",
 			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
 		]
@@ -13,5 +14,6 @@
 	"kartographer-error-bad_data": "JSON ವಿಷಯವು ತಪ್ಪಾಗಿದೆ",
 	"kartographer-tracking-category": "ನಕ್ಷೆಗಳಿರುವ ಪುಟಗಳು",
 	"kartographer-tracking-category-desc": "ಈ ಪುಟವು ನಕ್ಷೆಯನ್ನು ಹೊಂದಿದೆ",
-	"leafletdraw-edit-toolbar-actions-save-text": "ಉಳಿಸಿ"
+	"leafletdraw-edit-toolbar-actions-save-text": "ಉಳಿಸಿ",
+	"visualeditor-mwmapsdialog-language": "ಭಾಷೆ"
 }
