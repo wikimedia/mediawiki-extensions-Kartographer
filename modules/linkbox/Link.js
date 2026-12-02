@@ -41,7 +41,8 @@ function Link( options ) {
 	this.$container.addClass( 'mw-kartographer-link' );
 
 	this.center = options.center || 'auto';
-	this.zoom = options.zoom || 'auto';
+	// Zoom 0 shows the whole world, so only a missing zoom falls back to 'auto' (T422506)
+	this.zoom = Number.isFinite( options.zoom ) ? options.zoom : 'auto';
 	this.lang = options.lang || require( 'ext.kartographer.util' ).getDefaultLanguage();
 
 	this.opened = false;

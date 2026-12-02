@@ -462,11 +462,13 @@
 		"localBasePath": "tests/qunit",
 		"remoteExtPath": "Kartographer/tests/qunit",
 		"scripts": [
+			"linkbox.test.js",
 			"nearby.test.js",
 			"ve.ui.MWMapsDialog.test.js"
 		],
 		"dependencies": [
 			"ext.kartographer.dialog",
+			"ext.kartographer.linkbox",
 			"ext.kartographer.visualEditor"
 		]
 	},
