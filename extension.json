@@ -464,10 +464,12 @@
 		"scripts": [
 			"linkbox.test.js",
 			"nearby.test.js",
+			"sidebar.test.js",
 			"ve.ui.MWMapsDialog.test.js"
 		],
 		"dependencies": [
 			"ext.kartographer.dialog",
+			"ext.kartographer.dialog.sidebar",
 			"ext.kartographer.linkbox",
 			"ext.kartographer.visualEditor"
 		]

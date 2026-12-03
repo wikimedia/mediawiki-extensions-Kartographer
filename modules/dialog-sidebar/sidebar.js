@@ -46,7 +46,9 @@ SideBar.prototype.formatLink = function ( url ) {
 	const scale = Math.round( Math.pow( 2, Math.min( 3, Math.max( 0, 18 - this.initialMapPosition.zoom ) ) ) * 1000 );
 	url = url.replace( /{latitude}/g, this.initialMapPosition.center.lat );
 	url = url.replace( /{longitude}/g, this.initialMapPosition.center.lng );
-	url = url.replace( /{zoom}/g, this.initialMapPosition.zoom || mw.config.get( 'wgKartographerFallbackZoom' ) );
+	// Zoom 0 shows the whole world, so only a missing zoom uses the fallback (T422506)
+	url = url.replace( /{zoom}/g, Number.isFinite( this.initialMapPosition.zoom ) ?
+		this.initialMapPosition.zoom : mw.config.get( 'wgKartographerFallbackZoom' ) );
 	url = url.replace( /{title}/g, mw.config.get( 'wgTitle' ) );
 	url = url.replace( /{language}/g, this.dialog.map.lang );
 	url = url.replace( /{scale}/g, scale );
