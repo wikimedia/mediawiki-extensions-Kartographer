@@ -42,7 +42,7 @@ class Tag {
 		if ( $value !== null ) {
 			$value = intval( $value );
 			if ( $max && abs( $value ) > $max ) {
-				$this->status->fatal( 'kartographer-error-bad_attr', $name );
+				$this->status->fatal( 'kartographer-error-bad-attr', $name );
 				return null;
 			}
 		}
@@ -60,7 +60,7 @@ class Tag {
 		if ( $value !== null ) {
 			$value = floatval( $value );
 			if ( abs( $value ) > $max ) {
-				$this->status->fatal( 'kartographer-error-bad_attr', $name );
+				$this->status->fatal( 'kartographer-error-bad-attr', $name );
 				return null;
 			}
 		}
@@ -82,7 +82,7 @@ class Tag {
 
 		$value = trim( $this->args[$name] );
 		if ( $regexp && !preg_match( $regexp, $value ) ) {
-			$this->status->fatal( 'kartographer-error-bad_attr', $name );
+			$this->status->fatal( 'kartographer-error-bad-attr', $name );
 			return null;
 		}
 

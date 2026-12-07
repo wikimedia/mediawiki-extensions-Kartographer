@@ -93,11 +93,11 @@ class MapTagArgumentValidator {
 			} elseif ( is_numeric( $this->width ) &&
 				( $this->width < 1 || $this->width > self::MAX_PIXELS )
 			) {
-				$this->status->fatal( 'kartographer-error-bad_attr', 'width' );
+				$this->status->fatal( 'kartographer-error-bad-attr', 'width' );
 			}
 
 			if ( $this->height !== null && $this->height < 1 ) {
-				$this->status->fatal( 'kartographer-error-bad_attr', 'height' );
+				$this->status->fatal( 'kartographer-error-bad-attr', 'height' );
 			}
 		}
 

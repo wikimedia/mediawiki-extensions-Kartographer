@@ -193,7 +193,7 @@ class SimpleStyleParser {
 
 		if ( !$validator->isValid() ) {
 			$errors = $validator->getErrors( Validator::ERROR_DOCUMENT_VALIDATION );
-			$status = StatusValue::newFatal( 'kartographer-error-bad_data' );
+			$status = StatusValue::newFatal( 'kartographer-error-bad-data' );
 			$status->setResult( false, [ 'schema-errors' => $errors ] );
 			return $status;
 		}
