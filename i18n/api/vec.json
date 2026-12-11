@@ -1,0 +1,20 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"apihelp-sanitize-mapdata-summary": "Vèrifica i dati par l’estension Kartographer",
+	"apihelp-sanitize-mapdata-param-title": "Tìtoło de ła pàjina dove che sto GeoJSON el dovaria trovarse. Se no se ghe dà un tìtoło, se dòpara un tìtoło fitìsio.",
+	"apihelp-sanitize-mapdata-param-text": "GeoJSON da verifegar e netar",
+	"apihelp-sanitize-mapdata-example": "Vèrifica e neta un bloco GeoJSON",
+	"apihelp-query+mapdata-summary": "Domanda tuti i dati cartogràfeghi de Kartographer par łe pàjine indicà",
+	"apihelp-query+mapdata-example-1": "Domanda tuti i dati cartogràfeghi de ła pàjina <kbd>Metallica</kbd>",
+	"apihelp-query+mapdata-example-2": "Domanda i dati cartogràfeghi dei grupi <kbd>group1</kbd> e <kbd>group2</kbd> da ła pàjina <kbd>Metallica</kbd>",
+	"apihelp-query+mapdata-param-continue": "Dòpara sto paràmetro par continuar a scòrar i rexułtati",
+	"apihelp-query+mapdata-param-groups": "Grupi separà da bare verticałi par cui retornar i dati",
+	"apihelp-query+mapdata-param-limit": "Nùmaro de pàjine par cui retornar i dati",
+	"apihelp-query+mapdata-param-parser": "Parser de wikitesto da doparar",
+	"apihelp-query+mapdata-paramvalue-parser-parsoid": "Xenera HTML co [[mw:Parsoid|Parsoid]].",
+	"apihelp-query+mapdata-paramvalue-parser-legacy": "Xenera HTML co’l parser tradisionałe."
+}
