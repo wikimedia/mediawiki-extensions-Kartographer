@@ -85,6 +85,11 @@ function initMapBox( data, $container ) {
 
 	maps[ index ] = map;
 
+	// Usually map.doWhenReady() loads this, but for inline non-static maps
+	// (e.g. on Wikivoyage pages) we only call that function when a map is lazy loaded.
+	// If it is visible right away, we don't call that.
+	mw.loader.load( 'ext.kartographer.site' );
+
 	// Special case for collapsed maps.
 	// When the container is initially hidden Leaflet is not able to
 	// calculate the expected size when visible. We need to force

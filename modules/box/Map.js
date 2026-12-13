@@ -434,6 +434,9 @@ const KartographerMap = L.Map.extend( {
 	 * @chainable
 	 */
 	doWhenReady: function ( callback, context ) {
+		// Tolerate absence (T212645) and errors (T448693)
+		mw.loader.load( 'ext.kartographer.site' );
+
 		if ( this._kartographer_ready ) {
 			callback.call( context || this, this );
 		} else {
