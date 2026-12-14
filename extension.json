@@ -165,7 +165,6 @@
 				"ext.kartographer.lib.topojson",
 				"ext.kartographer",
 				"ext.kartographer.style",
-				"ext.kartographer.data",
 				"ext.kartographer.util"
 			],
 			"packageFiles": [
@@ -181,12 +180,18 @@
 				"openfullscreen_control.js",
 				"scale_control.js",
 				"dataLayerOpts.js",
+				{
+					"name": "wikimedia-mapdata.js",
+					"file": "../../lib/external/wikimedia-mapdata.js"
+				},
 				"data.js",
 				"Map.js",
 				"enablePreview.js"
 			],
 			"messages": [
-				"kartographer-attribution"
+				"kartographer-attribution",
+				"kartographer-attribution-externaldata",
+				"project-localized-name-commonswiki"
 			]
 		},
 		"ext.kartographer.linkbox": {
@@ -197,15 +202,6 @@
 			],
 			"dependencies": [
 				"ext.kartographer.util"
-			]
-		},
-		"ext.kartographer.data": {
-			"scripts": [
-				"lib/external/wikimedia-mapdata.js"
-			],
-			"messages": [
-				"kartographer-attribution-externaldata",
-				"project-localized-name-commonswiki"
 			]
 		},
 		"ext.kartographer.dialog": {

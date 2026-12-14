@@ -1,4 +1,4 @@
-const DataManager = require( 'ext.kartographer.data' );
+const DataManager = require( './wikimedia-mapdata.js' );
 
 module.exports = function () {
 	return DataManager( {
