@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"Vajotwo"
+		]
+	},
+	"kartographer-wv-group": "Grupo:",
+	"kartographer-wv-warning-external-source-title": "Fonte de dati esterna",
+	"kartographer-wv-warning-external-source-message": "Sto contenuto el xe ospità da un servisio esterno. Se te lo àtivi, el fornidor de ła mapa el resevarà el to indiriso IP e altri dati.",
+	"kartographer-wv-warning-external-source-agree": "Go capìo",
+	"kartographer-wv-warning-external-source-disagree": "Anuła"
+}
