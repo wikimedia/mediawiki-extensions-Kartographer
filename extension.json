@@ -162,7 +162,6 @@
 				"mediawiki.util",
 				"oojs-ui.styles.icons-media",
 				"mapbox",
-				"ext.kartographer.lib.topojson",
 				"ext.kartographer",
 				"ext.kartographer.style",
 				"ext.kartographer.util"
@@ -380,15 +379,6 @@
 			"styles": [
 				"lib/external/leaflet.markercluster/MarkerCluster.css",
 				"lib/external/leaflet.markercluster/MarkerCluster.Default.css"
-			]
-		},
-		"ext.kartographer.lib.topojson": {
-			"dependencies": [
-				"mapbox"
-			],
-			"scripts": [
-				"lib/topojson/topojson.js",
-				"lib/topojson/loader.js"
 			]
 		},
 		"ext.kartographer.wv": {

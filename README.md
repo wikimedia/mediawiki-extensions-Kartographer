@@ -22,7 +22,6 @@ See https://wiki.openstreetmap.org/wiki/Tile_servers
 * [Simplestyle](https://github.com/mapbox/simplestyle-spec) – extension to the GeoJSON standard
 * Static as in "static map frame" – the static .png rendering of a `<mapframe>` tag; note this is always present, but overlayed with a dynamic map frame, depending on the configuration
 * Tile – see [en:Tiled web map](https://en.wikipedia.org/wiki/Tiled_web_map)
-* [TopoJSON](https://github.com/topojson/topojson) – extension to the GeoJSON standard that encodes topology
 * VE – VisualEditor
 * [Wikivoyage](https://www.wikivoyage.org/) – primary user of dynamic maps and the nearby feature on the Wikimedia cluster
 * WV – Wikivoyage
