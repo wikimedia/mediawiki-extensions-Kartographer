@@ -1,9 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"kartographer-broken-category-desc": "ورقے وچ غلط نقشہ ورتݨا شامل ہے",
 	"kartographer-tracking-category": "نقشیاں آلے ورقے",
 	"kartographer-tracking-category-desc": "ایں ورقے وچ نقشہ ہے",
 	"kartographer-specialmap-invalid-coordinates": "غلط کوآرڈینیٹ ݙتن",
