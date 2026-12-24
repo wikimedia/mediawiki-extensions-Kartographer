@@ -1,0 +1,20 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"apihelp-sanitize-mapdata-summary": "Kartographer ایکسٹینشن کیتے ڈیٹا جانچ کریندے",
+	"apihelp-sanitize-mapdata-param-title": "اوں صفحے دا عنوان جتھاں ایہ GeoJSON ہووݨا چاہیدا ہے۔ جے کوئی عنوان نہ ݙتا ونڄے، تاں ہک فرضی عنوان چُݨ گھدا ویسی۔",
+	"apihelp-sanitize-mapdata-param-text": "صاف کرݨ آلا GeoJSON",
+	"apihelp-sanitize-mapdata-example": "GeoJSON بلاب صاف کرو",
+	"apihelp-query+mapdata-summary": "ݙتے گئے صفحیاں کیتے سارا Kartographer نقشہ ڈیٹا منگو",
+	"apihelp-query+mapdata-example-1": "صفحہ <kbd>Metallica</kbd> توں سارا نقشہ ڈیٹا منگو",
+	"apihelp-query+mapdata-example-2": "صفحے <kbd>Metallica</kbd> توں گروپاں <kbd>group1</kbd> تے <kbd>group2</kbd> وچ نقشہ ڈیٹا منگو",
+	"apihelp-query+mapdata-param-continue": "نتائج وچ اڳوں ودھݨ کیتے ایہ پیرامیٹر ورتو",
+	"apihelp-query+mapdata-param-groups": "او گروپ جنہاں کیتے ڈیٹا واپس کرݨا ہے، پائپ نال وکھ کیتے گئے",
+	"apihelp-query+mapdata-param-limit": "کتنے صفحیاں دا ڈیٹا واپس کرݨا ہے",
+	"apihelp-query+mapdata-param-parser": "کہڑا وکی متن پارسر ورتݨا ہے",
+	"apihelp-query+mapdata-paramvalue-parser-parsoid": "[[mw:Parsoid|Parsoid]] ورت تے HTML بݨائو۔",
+	"apihelp-query+mapdata-paramvalue-parser-legacy": "پرانا پارسر ورت تے HTML بݨائو۔"
+}
