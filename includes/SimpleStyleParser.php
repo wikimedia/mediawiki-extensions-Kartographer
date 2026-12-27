@@ -318,7 +318,7 @@ class SimpleStyleParser {
 	/**
 	 * HACK: this function supports JsonConfig-style localization that doesn't pass validation
 	 */
-	private function parseWikitextProperties( stdClass $properties ) {
+	private function parseWikitextProperties( stdClass $properties ): void {
 		$saveUnparsed = $this->options['saveUnparsed'] ?? false;
 
 		foreach ( self::WIKITEXT_PROPERTIES as $prop ) {

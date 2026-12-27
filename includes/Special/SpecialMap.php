@@ -27,7 +27,7 @@ class SpecialMap extends UnlistedSpecialPage {
 	}
 
 	/** @inheritDoc */
-	public function execute( $par ) {
+	public function execute( $par ): void {
 		$this->setHeaders();
 		$output = $this->getOutput();
 		$output->addModuleStyles( 'ext.kartographer.specialMap' );

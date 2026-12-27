@@ -19,7 +19,7 @@ use MediaWiki\ResourceLoader as RL;
 class DataModule extends RL\Module {
 
 	/** @inheritDoc */
-	public function getScript( RL\Context $context ) {
+	public function getScript( RL\Context $context ): string {
 		$config = $this->getConfig();
 		return 'mw.config.set('
 				. $context->encodeJson( [
@@ -37,12 +37,12 @@ class DataModule extends RL\Module {
 	}
 
 	/** @inheritDoc */
-	public function enableModuleContentVersion() {
+	public function enableModuleContentVersion(): bool {
 		return true;
 	}
 
 	/** @inheritDoc */
-	public function supportsURLLoading() {
+	public function supportsURLLoading(): bool {
 		// always use getScript() to acquire JavaScript (even in debug mode)
 		return false;
 	}

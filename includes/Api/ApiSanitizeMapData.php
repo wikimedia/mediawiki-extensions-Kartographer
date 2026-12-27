@@ -38,7 +38,7 @@ class ApiSanitizeMapData extends ApiBase {
 	}
 
 	/** @inheritDoc */
-	public function execute() {
+	public function execute(): void {
 		$params = $this->extractRequestParams();
 
 		$title = Title::newFromText( $params['title'] );
@@ -78,7 +78,7 @@ class ApiSanitizeMapData extends ApiBase {
 	}
 
 	/** @inheritDoc */
-	public function getAllowedParams() {
+	public function getAllowedParams(): array {
 		return [
 			'title' => [
 				ParamValidator::PARAM_TYPE => 'string',
@@ -92,12 +92,12 @@ class ApiSanitizeMapData extends ApiBase {
 	}
 
 	/** @inheritDoc */
-	public function mustBePosted() {
+	public function mustBePosted(): bool {
 		return true;
 	}
 
 	/** @inheritDoc */
-	protected function getExamplesMessages() {
+	protected function getExamplesMessages(): array {
 		return [
 			'action=sanitize-mapdata&text={"foo":"bar"}' => 'apihelp-sanitize-mapdata-example',
 		];
@@ -107,7 +107,7 @@ class ApiSanitizeMapData extends ApiBase {
 	 * Indicate that this API can change at any time
 	 * @return bool
 	 */
-	public function isInternal() {
+	public function isInternal(): bool {
 		return true;
 	}
 }

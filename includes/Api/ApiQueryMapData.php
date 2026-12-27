@@ -34,7 +34,7 @@ class ApiQueryMapData extends ApiQueryBase {
 	}
 
 	/** @inheritDoc */
-	public function execute() {
+	public function execute(): void {
 		$params = $this->extractRequestParams();
 		$limit = $params['limit'];
 
@@ -141,7 +141,7 @@ class ApiQueryMapData extends ApiQueryBase {
 	}
 
 	/** @inheritDoc */
-	public function getAllowedParams() {
+	public function getAllowedParams(): array {
 		return [
 			'groups' => [
 				ParamValidator::PARAM_TYPE => 'string',
@@ -170,7 +170,7 @@ class ApiQueryMapData extends ApiQueryBase {
 	}
 
 	/** @inheritDoc */
-	public function getExamplesMessages() {
+	public function getExamplesMessages(): array {
 		return [
 			'action=query&prop=mapdata&titles=Metallica' => 'apihelp-query+mapdata-example-1',
 			'action=query&prop=mapdata&titles=Metallica&mpdgroups=group1|group2'
@@ -179,12 +179,12 @@ class ApiQueryMapData extends ApiQueryBase {
 	}
 
 	/** @inheritDoc */
-	public function getCacheMode( $params ) {
+	public function getCacheMode( $params ): string {
 		return 'public';
 	}
 
 	/** @inheritDoc */
-	public function isInternal() {
+	public function isInternal(): bool {
 		return true;
 	}
 
@@ -197,10 +197,14 @@ class ApiQueryMapData extends ApiQueryBase {
 	 *
 	 * @param PageIdentity $title
 	 * @param int|null $requestedRevId
-	 *
-	 * @return ParserOutput|false
+	 * @param ParserOptions $parserOptions
+	 * @return ParserOutput|null
 	 */
-	private function getParserOutput( PageIdentity $title, ?int $requestedRevId, ParserOptions $parserOptions ) {
+	private function getParserOutput(
+		PageIdentity $title,
+		?int $requestedRevId,
+		ParserOptions $parserOptions,
+	): ?ParserOutput {
 		if ( ExtensionRegistry::getInstance()->isLoaded( 'FlaggedRevs' ) && $this->flaggedRevsParserCacheFactory ) {
 			$page = FlaggableWikiPage::newInstance( $title );
 			$isOldRev = $requestedRevId && $requestedRevId !== $page->getLatest();
@@ -227,7 +231,7 @@ class ApiQueryMapData extends ApiQueryBase {
 		// Note: This might give slightly different results than a FlaggedRevs parse of the stable
 		// revision, for example a mapframe template will use its latest revision rather than the
 		// stable template revision.
-		return $page->getParserOutput( $parserOptions, $requestedRevId );
+		return $page->getParserOutput( $parserOptions, $requestedRevId ) ?: null;
 	}
 
 }
