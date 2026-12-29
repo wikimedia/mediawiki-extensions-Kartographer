@@ -5,7 +5,7 @@ if ( $IP === false ) {
 }
 require_once "$IP/maintenance/Maintenance.php";
 
-use MediaWiki\Deferred\LinksUpdate\CategoryLinksTable;
+use MediaWiki\DB\VirtualDomains;
 use MediaWiki\Maintenance\Maintenance;
 use MediaWiki\Title\Title;
 use MediaWiki\Utils\BatchRowIterator;
@@ -37,7 +37,7 @@ class PurgeMapPages extends Maintenance {
 		$linksMigration = $this->getServiceContainer()->getLinksMigration();
 		$queryInfo = $linksMigration->getQueryInfo( 'categorylinks' );
 		$iterator = new BatchRowIterator(
-			$this->getReplicaDB( CategoryLinksTable::VIRTUAL_DOMAIN ),
+			$this->getReplicaDB( VirtualDomains::LINKS ),
 			array_merge( $queryInfo['tables'], [ 'page' ] ),
 			[ 'cl_type', 'cl_sortkey', 'cl_from' ],
 			$this->getBatchSize()
