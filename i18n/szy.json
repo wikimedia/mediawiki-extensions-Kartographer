@@ -12,7 +12,7 @@
 	"kartographer-desc": "mahasa pacunus papo tayza wiki kasabelih",
 	"kartographer-error-context-multi": "$1 munday:\n$2",
 	"kartographer-error-missing-attr": "mahedaw susin \"$1\"",
-	"kartographer-error-bad_attr": "susin \"$1\" a sulyang la’cus",
+	"kartographer-error-bad-attr": "susin \"$1\" a sulyang la’cus",
 	"kartographer-tracking-category": "sipapoay a kasabelih",
 	"kartographer-tracking-category-desc": "izaw tituay kasabelih",
 	"kartographer-linktype-map": "papo",

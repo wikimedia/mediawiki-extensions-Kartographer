@@ -14,7 +14,7 @@
 	"kartographer-error-context-multi": "$1 ستونزې:\n $2",
 	"kartographer-error-json": "جی‌اېس‌او‌اېن ټوټه کولی نشي: $1",
 	"kartographer-error-missing-attr": "\"$1\" ځانگړی‌کونگ ورک دی",
-	"kartographer-error-bad_attr": "\"$1\" ځانگړی‌کونگ يو ناچله ارزښت لري",
+	"kartographer-error-bad-attr": "\"$1\" ځانگړی‌کونگ يو ناچله ارزښت لري",
 	"kartographer-tracking-category": "نخشه‌کښوونکي پراختيا کاروونکي مخونه",
 	"kartographer-tracking-category-desc": "دا مخ يوه نخشه لري",
 	"kartographer-specialmap-world": "د نړۍ نخشه",

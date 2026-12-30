@@ -6,7 +6,7 @@
 		]
 	},
 	"kartographer-error-missing-attr": "Atributi \"$1\" mungon",
-	"kartographer-error-bad_attr": "Atributi \"$1\" ka një vlerë të pavlefshme",
+	"kartographer-error-bad-attr": "Atributi \"$1\" ka një vlerë të pavlefshme",
 	"kartographer-tracking-category": "Faqe me harta",
 	"kartographer-tracking-category-desc": "Faqja përfshin një hartë",
 	"kartographer-linktype-aerial": "Ajror",

@@ -12,7 +12,7 @@
 	"kartographer-error-context-multi": "Problemi s $1:\n$2",
 	"kartographer-error-json": "Ne mogu raščlaniti JSON: $1",
 	"kartographer-error-missing-attr": "Nedostaje atribut \"$1\"",
-	"kartographer-error-bad_attr": "Atribut \"$1\" nema ispravnu vrijednost",
+	"kartographer-error-bad-attr": "Atribut \"$1\" nema ispravnu vrijednost",
 	"kartographer-error-latlon": "Trebate navesti i \"latitude\" i \"longitude\" ili nijedno",
 	"kartographer-error-title": "\"$1\" nije ispravna stranica s kartografskim podacima",
 	"kartographer-tracking-category": "Stranice koje koriste dodatak Kartographer",
